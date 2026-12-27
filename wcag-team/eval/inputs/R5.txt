@@ -1,0 +1,25 @@
+Опис: сторінка новини кафедри з навігацією, посиланням пропуску меню і однією статтею.
+HTML:
+<!DOCTYPE html>
+<html lang="uk">
+<head><title>Новини кафедри</title></head>
+<body>
+  <a href="#main">Перейти до змісту</a>
+  <nav aria-label="Основна навігація">
+    <ul>
+      <li><a href="/">Головна</a></li>
+      <li><a href="/news" aria-current="page">Новини</a></li>
+      <li><a href="/contacts">Контакти</a></li>
+    </ul>
+  </nav>
+  <main id="main">
+    <h1>Новини кафедри</h1>
+    <article>
+      <h2>Відкрито набір на курс</h2>
+      <img src="course.jpg" alt="Студенти слухають лекцію в аудиторії">
+      <p>Запис на курс відкрито до кінця місяця.</p>
+      <a href="/news/1">Читати новину «Відкрито набір на курс»</a>
+    </article>
+  </main>
+</body>
+</html>

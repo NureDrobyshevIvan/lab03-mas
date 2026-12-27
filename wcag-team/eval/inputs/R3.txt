@@ -1,0 +1,10 @@
+Опис: форма реєстрації з вибором мови інтерфейсу і повідомленням про помилку під полями.
+HTML:
+<form onsubmit="return check()">
+  <h2>Реєстрація</h2>
+  <label>Ім'я</label><input name="n" style="outline:none">
+  <label for="e">Email</label><input id="e" type="text" onblur="validate()">
+  <select onchange="this.form.submit()"><option>Українська</option><option>English</option></select>
+  <p id="err" style="color:red"></p>
+  <button>OK</button>
+</form>

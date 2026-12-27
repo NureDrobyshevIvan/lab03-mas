@@ -1,0 +1,10 @@
+Опис: сторінка входу в студентський кабінет, один екран із логотипом, двома полями і кнопкою.
+HTML:
+<div id="login" style="font-family:sans-serif">
+  <div style="color:#aaa;background:#fff;font-size:12px">Вхід до кабінету</div>
+  <img src="logo.png">
+  <input type="text" placeholder="Email" style="border:none">
+  <input type="password" placeholder="Пароль">
+  <div class="btn" onclick="login()" style="background:#ccc;color:#fff">Увійти</div>
+  <a href="/reset">Натисніть тут</a>
+</div>

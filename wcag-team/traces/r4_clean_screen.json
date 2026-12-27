@@ -1,0 +1,116 @@
+{
+  "state": {
+    "drafts": 1,
+    "feedback": "",
+    "format_issues": [],
+    "description": "форма зворотного зв'язку з двома полями і повідомленням про результат відправки.",
+    "html": "<div lang=\"uk\">\n  <h1>Зворотний зв'язок</h1>\n  <form>\n    <label for=\"name\">Ім'я (обов'язково)</label>\n    <input id=\"name\" name=\"name\" autocomplete=\"name\" required>\n    <label for=\"mail\">Email (обов'язково)</label>\n    <input id=\"mail\" name=\"mail\" type=\"email\" autocomplete=\"email\" aria-describedby=\"mail-hint\" required>\n    <p id=\"mail-hint\">Ми не публікуємо вашу адресу.</p>\n    <button type=\"submit\">Надіслати</button>\n    <p id=\"msg\" role=\"status\"></p>\n  </form>\n</div>",
+    "understandable": {
+      "findings": []
+    },
+    "perceivable": {
+      "findings": []
+    },
+    "operable": {
+      "findings": []
+    },
+    "raw_findings": [],
+    "findings": [],
+    "findings_json": "[]",
+    "report_draft": {
+      "summary": "Аналіз форми зворотного зв'язку не виявив жодних порушень критеріїв доступності. Аудитори не надали жодних зауважень, оскільки код HTML містить належні мітки, пов'язані описи та атрибути. Структура документу є повною та готовою до використання.",
+      "priorities": [],
+      "decision": "APPROVE",
+      "comments": []
+    },
+    "stop_reason": "approved",
+    "report": "# Аудит доступності екрана (WCAG 2.2)\n\nАналіз форми зворотного зв'язку не виявив жодних порушень критеріїв доступності. Аудитори не надали жодних зауважень, оскільки код HTML містить належні мітки, пов'язані описи та атрибути. Структура документу є повною та готовою до використання.\n\n## Порушення (0)\n\n## Рішення\nAPPROVE, раундів аудиту: 1 (причина зупинки: approved)."
+  },
+  "trace": [
+    {
+      "t": 0.0,
+      "author": "wcag_team",
+      "node": "intake@1",
+      "route": "ok",
+      "text": "",
+      "output": "Опис: форма зворотного зв'язку з двома полями і повідомленням про результат відправки.\nHTML: <div lang=\"uk\">\n  <h1>Зворотний зв'язок</h1>\n  <form>\n    <label for=\"name\">Ім'я (обов'язково)</label>\n    <input id=\"name\" name=\"name\" autocomplete=\"name\" required>\n    <label for=\"mail\">Email (обов'язково)"
+    },
+    {
+      "t": 0.81,
+      "author": "understandable_auditor",
+      "node": "understandable_auditor@1",
+      "route": null,
+      "text": "{\"findings\": []}",
+      "output": "{'findings': []}"
+    },
+    {
+      "t": 0.89,
+      "author": "perceivable_auditor",
+      "node": "perceivable_auditor@1",
+      "route": null,
+      "text": "{\n  \"findings\": []\n}",
+      "output": "{'findings': []}"
+    },
+    {
+      "t": 2.9,
+      "author": "operable_auditor",
+      "node": "operable_auditor@1",
+      "route": null,
+      "text": "{\n  \"findings\": []\n}",
+      "output": "{'findings': []}"
+    },
+    {
+      "t": 2.9,
+      "author": "wcag_team",
+      "node": "audits@1",
+      "route": null,
+      "text": "",
+      "output": "{'understandable_auditor': {'findings': []}, 'operable_auditor': {'findings': []}, 'perceivable_auditor': {'findings': []}}"
+    },
+    {
+      "t": 2.9,
+      "author": "wcag_team",
+      "node": "check_findings@1",
+      "route": "ok",
+      "text": "",
+      "output": ""
+    },
+    {
+      "t": 3.6,
+      "author": "report_writer",
+      "node": "report_writer@1",
+      "route": null,
+      "text": "{\n  \"summary\": \"Аналіз форми зворотного зв'язку не виявив жодних порушень критеріїв доступності. Аудитори не надали жодних зауважень, оскільки код HTML містить належні мітки, пов'язані описи та атрибути. Структура документу є повною та готовою до використання.\",\n  \"priorities\": [],\n  \"decision\": \"APPROVE\",\n  \"comments\": []\n}",
+      "output": "{'summary': \"Аналіз форми зворотного зв'язку не виявив жодних порушень критеріїв доступності. Аудитори не надали жодних зауважень, оскільки код HTML містить належні мітки, пов'язані описи та атрибути. Структура документу є повною та готовою до використання.\", 'priorities': [], 'decision': 'APPROVE',"
+    },
+    {
+      "t": 3.6,
+      "author": "wcag_team",
+      "node": "gate@1",
+      "route": "publish",
+      "text": "",
+      "output": "{'summary': \"Аналіз форми зворотного зв'язку не виявив жодних порушень критеріїв доступності. Аудитори не надали жодних зауважень, оскільки код HTML містить належні мітки, пов'язані описи та атрибути. Структура документу є повною та готовою до використання.\", 'priorities': [], 'decision': 'APPROVE',"
+    },
+    {
+      "t": 3.6,
+      "author": "wcag_team",
+      "node": "publish@1",
+      "route": null,
+      "text": "# Аудит доступності екрана (WCAG 2.2)\n\nАналіз форми зворотного зв'язку не виявив жодних порушень критеріїв доступності. Аудитори не надали жодних зауважень, оскільки код HTML містить належні мітки, пов'язані описи та атрибути. Структура документу є повною та готовою до використання.\n\n## Порушення (0)\n\n## Рішення\nAPPROVE, раундів аудиту: 1 (причина зупинки: approved).",
+      "output": "# Аудит доступності екрана (WCAG 2.2)\n\nАналіз форми зворотного зв'язку не виявив жодних порушень критеріїв доступності. Аудитори не надали жодних зауважень, оскільки код HTML містить належні мітки, пов'язані описи та атрибути. Структура документу є повною та готовою до використання.\n\n## Порушення (0"
+    }
+  ],
+  "llm_calls": {
+    "understandable_auditor": 1,
+    "perceivable_auditor": 1,
+    "operable_auditor": 1,
+    "report_writer": 1
+  },
+  "tokens": {
+    "understandable_auditor": 629,
+    "perceivable_auditor": 612,
+    "operable_auditor": 610,
+    "report_writer": 467
+  },
+  "seconds": 3.6
+}

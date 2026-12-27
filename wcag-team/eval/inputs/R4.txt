@@ -1,0 +1,14 @@
+Опис: форма зворотного зв'язку з двома полями і повідомленням про результат відправки.
+HTML:
+<div lang="uk">
+  <h1>Зворотний зв'язок</h1>
+  <form>
+    <label for="name">Ім'я (обов'язково)</label>
+    <input id="name" name="name" autocomplete="name" required>
+    <label for="mail">Email (обов'язково)</label>
+    <input id="mail" name="mail" type="email" autocomplete="email" aria-describedby="mail-hint" required>
+    <p id="mail-hint">Ми не публікуємо вашу адресу.</p>
+    <button type="submit">Надіслати</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div>

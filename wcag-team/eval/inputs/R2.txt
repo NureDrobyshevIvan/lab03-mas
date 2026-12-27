@@ -1,0 +1,10 @@
+Опис: головна сторінка новин університету з каруселлю, промо-відео і посиланнями на новини.
+HTML:
+<div class="carousel" data-autoplay="3000">
+  <img src="slide1.jpg">
+  <img src="slide2.jpg" alt="image">
+  <div class="arrow" onclick="next()">&gt;</div>
+</div>
+<video src="promo.mp4" autoplay loop></video>
+<p><a href="/news/1">Читати далі</a></p>
+<p><a href="/news/2">Читати далі</a></p>
